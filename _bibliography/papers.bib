@@ -1,5 +1,23 @@
 ---
 ---
+@article{rossi2026aligning,
+  title       = {Aligning great ape vocal repertoires with large language models reveals a shared code},
+  author      = {Emanuele Rossi and Alban Lemasson and Florence Levr{\'e}ro and Roberta Salmi and Sumir Keenan and Adi {Behar Medrano} and M{\'e}lissa Berthet and Josep Call and Isabelle Dautriche and C{\'e}dric Girard-Buttoz and Nicolas Mathevon and Olivier Pietquin and Lucie Ravaux and Robin J. Ryder and Ambre Salis and Philippe Schlenker and Emanuele Rodol{\`a} and Ma{\"e}l M. Leroux and Emmanuel Chemla},
+  year        = {2026},
+  journal     = {bioRxiv},
+  abbr        = {bioRxiv},
+  preview     = {apecalls.png},
+  biorxiv     = {10.64898/2026.12.02.769195v1},
+  website     = {https://apecalls.pages.dev},
+  dataset     = {https://huggingface.co/datasets/apecalls/recordings},
+  pubtype     = {preprint},
+  topics      = {animal-communication},
+  bibtex_show = {true},
+  selected    = {true},
+  abstract    = {Great apes last shared a common ancestor about 16 million years ago and have since diverged in ecology, social life and anatomy, but how similar their vocal communication has remained is unknown. Answering this requires comparing calls across species, yet each repertoire has been described in its own terms, with names and units that rarely line up. We introduce a scalable approach in which large language models distil decades of field research into evidence-backed descriptions of each call's context of use and acoustic form, then score the similarity of every pair of calls. Applied to bonobos, chimpanzees, gorillas and orangutans, it yields a standardised database of their 80 call types, released as an interactive atlas. Descriptions and similarity scores agree with expert judgement, and acoustic scores with recordings. We find that calls of different species used in closely matching contexts sound alike up to four times more often than chance, and that a shared core of six call types recurs in all four apes, from laughter-like panting in play to screams under attack and very high-pitched calls of infants in distress. Requiring no recordings, the approach opens comparative vocal research to any species with a published repertoire.}
+}
+
+
 @article{mustun2026openwhistle,
   title       = {OpenWhistle: A Large-Scale Longitudinal Dataset and Benchmark of Bottlenose Dolphin Vocalizations},
   author      = {Faadil Mustun and Chiara Semenzin and Roberto Dess\`i and Pablo {Robin Guerrero} and Pierre Orhan and Alexis Emanuelli and Emanuele Rossi and Yair Lakretz and Gonzalo {de Polavieja} and Germ{\'a}n Sumbre},
@@ -50,7 +68,6 @@
   pubtype     = {preprint},
   topics      = {animal-communication},
   bibtex_show = {true},
-  selected    = {true},
   abstract    = {We introduce lexical acoustic coding (LAC), a framework that enables LLM agents to transmit audio through natural language. A sender converts a waveform into interpretable, non-learned acoustic descriptors, quantizes each with a feature-specific interval vocabulary, and verbalizes the result as a plain English sentence. The receiver parses the sentence back into labels, inverts each label to an interval target, and renders a waveform via a decoder with closed-loop refinement. We frame LAC as a finite-rate lossy quantizer, exposing trade-offs among vocabulary size, transmission rate, and audio fidelity, and show that plain text can preserve enough acoustic information for intelligible reconstruction while remaining human-readable and editable.}
 }
 
@@ -205,7 +222,7 @@
   journal     = {bioRxiv},
   abbr        = {bioRxiv},
   preview     = {pinder.png},
-  biorxiv     = {2024.07.17.603980v4},
+  biorxiv     = {10.1101/2024.07.17.603980v4},
   selected    = {false},
   code        = {https://github.com/pinder-org/pinder},
   website     = {https://www.pinder.sh/},
@@ -222,7 +239,7 @@
   journal     = {ICML ML for Life and Material Science Workshop},
   abbr        = {ICML},
   preview     = {plinder.png},
-  biorxiv     = {2024.07.17.603955v3},
+  biorxiv     = {10.1101/2024.07.17.603955v3},
   code        = {https://github.com/plinder-org/plinder},
   website     = {https://www.plinder.sh/},
   dataset     = {https://console.cloud.google.com/storage/browser/plinder},
@@ -247,7 +264,6 @@
   pubtype     = {conference},
   topics      = {graphs},
   bibtex_show = {true},
-  selected    = {true},
   abstract    = {Many real world graphs are inherently dynamic, constantly evolving with node and edge additions. These graphs can be represented by temporal graphs, either through a stream of edge events or a sequence of graph snapshots. Until now, the development of machine learning methods for both types has occurred largely in isolation, resulting in limited experimental comparison and theoretical crosspollination between the two. In this paper, we introduce Unified Temporal Graph (UTG), a framework that unifies snapshot-based and event-based machine learning models under a single umbrella, enabling models developed for one representation to be applied effectively to datasets of the other. We also propose a novel UTG training procedure to boost the performance of snapshot-based models in the streaming setting. We comprehensively evaluate both snapshot and event-based models across both types of temporal graphs on the temporal link prediction task. Our main findings are threefold: first, when combined with UTG training, snapshot-based models can perform competitively with event-based models such as TGN and GraphMixer even on event datasets. Second, snapshot-based models are at least an order of magnitude faster than most event-based models during inference. Third, while event-based methods such as NAT and DyGFormer outperforms snapshot-based methods on both types of temporal graphs, this is because they leverage joint neighborhood structural features thus emphasizing the potential to incorporate these features into snapshotbased models as well. These findings highlight the importance of comparing model architectures independent of the data format and suggest the potential of combining the efficiency of snapshot-based models with the performance of event-based models in the future.}
 }
 

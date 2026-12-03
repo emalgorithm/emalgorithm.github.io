@@ -6,6 +6,10 @@ This file contains site-specific instructions for emalgorithm.github.io, a fork 
 
 This repo is a fork of al-folio. Keep changes content-focused; minimise style/template edits to reduce merge conflicts with upstream updates. Refer to `docs/CUSTOMIZE.md` before making any theme changes.
 
+## Upstream vs fork
+
+Files listed in `.al-folio-overrides.yml` are gem copies with our own edits on top; the manifest names the gem file, not who wrote each line. Before calling anything upstream, check with `bundle exec al-folio upgrade overrides diff <path>` (in Docker) or `git log -S '<line>'`. Fork code is ours to change.
+
 ## Running locally
 
 Use Docker: `docker compose up -d` → http://localhost:8080/. If Docker is down, start it.

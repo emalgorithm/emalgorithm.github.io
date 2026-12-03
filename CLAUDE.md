@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Site-specific instructions are in [LOCAL_AGENTS.md](LOCAL_AGENTS.md).
+@LOCAL_AGENTS.md
 
 @AGENTS.md
 

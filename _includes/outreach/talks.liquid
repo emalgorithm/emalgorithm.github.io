@@ -20,8 +20,9 @@
                   {{ item.venue }}
                 {%- endif -%}
               </small>
-              {% if item.slides_html_url or item.slides_pdf_url or item.video_url %}
+              {% if item.type == 'keynote' or item.slides_html_url or item.slides_pdf_url or item.video_url %}
                 <div class="links">
+                  {% include outreach/keynote_badge.liquid talk=item %}
                   {% if item.slides_html_url %}
                     {% assign html_external = item.slides_html_url contains '://' %}
                     <a

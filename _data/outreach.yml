@@ -85,6 +85,7 @@ talks:
     title: "Machine Learning on Dynamic Graphs: Temporal Graph Networks"
     venue: "GNNSys'21 Workshop"
     venue_url: https://gnnsys.github.io/
+    type: keynote
 
   - date: "2021-01-22"
     title: "Dynamic Graphs and Temporal Graph Networks"

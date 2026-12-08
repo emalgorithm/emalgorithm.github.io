@@ -236,6 +236,20 @@ html[data-theme="dark"] {
   }
 }
 
+// Soft pill marking keynote talks on the outreach and TGN pages
+.keynote-tag {
+  display: inline-block;
+  margin-right: 0.5em;
+  padding: 0.05em 0.6em;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
+  color: var(--global-theme-color);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  vertical-align: 0.08em;
+}
+
 // Publication / outreach link buttons were uppercase under v0.x mdbootstrap
 // (.btn { text-transform: uppercase }); v1's core .btn is not. Restore it.
 .links a.btn {

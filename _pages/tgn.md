@@ -78,15 +78,15 @@ The official PyTorch implementation is available at [twitter-research/tgn](https
           <td>
             <em>{{ item.title }}</em><br>
             <small>
+              {% include outreach/keynote_badge.liquid talk=item %}
               {%- if item.venue_url -%}
                 <a href="{{ item.venue_url }}" target="_blank" rel="noopener noreferrer">{{ item.venue }}</a>
               {%- else -%}
                 {{ item.venue }}
               {%- endif -%}
             </small>
-            {% if item.type == 'keynote' or item.slides_pdf_url or item.video_url %}
+            {% if item.slides_pdf_url or item.video_url %}
               <div class="links">
-                {% include outreach/keynote_badge.liquid talk=item %}
                 {% if item.slides_pdf_url %}
                   <a href="{{ item.slides_pdf_url | relative_url }}" class="btn btn-sm z-depth-0" role="button">Slides (PDF)</a>
                 {% endif %}

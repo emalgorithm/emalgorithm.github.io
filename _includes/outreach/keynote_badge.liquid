@@ -1,5 +1,6 @@
-{% if include.talk.type == 'keynote' %}
-  <span class="btn btn-sm z-depth-0" style="background-color: var(--global-theme-color); color: white; cursor: default;"
-    ><i class="fa-solid fa-microphone" style="margin-right: 0.3em;"></i> Keynote</span
+{%- if include.talk.type == 'keynote' -%}
+  <span
+    style="display: inline-block; margin-right: 0.45em; padding: 0 0.45em; border: 1px solid var(--global-theme-color); border-radius: 0.25rem; color: var(--global-theme-color); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.05em; line-height: 1.45; text-transform: uppercase; vertical-align: 0.1em;"
+    >Keynote</span
   >
-{% endif %}
+{%- endif -%}

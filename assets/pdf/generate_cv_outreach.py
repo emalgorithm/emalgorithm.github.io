@@ -177,7 +177,8 @@ def linked_text(text: str, url: str | None) -> str:
 
 
 def linked_venue(talk: dict[str, str]) -> str:
-    return linked_text(talk["venue"], talk.get("venue_url"))
+    venue = linked_text(talk["venue"], talk.get("venue_url"))
+    return f"{venue} (Keynote)" if talk.get("type") == "keynote" else venue
 
 
 def resource_links(talk: dict[str, str]) -> str:

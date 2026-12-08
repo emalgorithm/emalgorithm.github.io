@@ -78,6 +78,7 @@ The official PyTorch implementation is available at [twitter-research/tgn](https
           <td>
             <em>{{ item.title }}</em><br>
             <small>
+              {% include outreach/keynote_tag.liquid talk=item %}
               {%- if item.venue_url -%}
                 <a href="{{ item.venue_url }}" target="_blank" rel="noopener noreferrer">{{ item.venue }}</a>
               {%- else -%}
